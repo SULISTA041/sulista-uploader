@@ -1,0 +1,33 @@
+# Configurações do usuário
+config.json
+.sulista_uploader/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+env/
+.env
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup
+*.bak
+*.old
+
+# Arquivos temporários
+*.tmp
+*.temp
